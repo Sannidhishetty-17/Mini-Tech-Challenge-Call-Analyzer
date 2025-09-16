@@ -1,0 +1,109 @@
+Transcript,Summary,Sentiment
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed and my card was charged twice.
+Agent: I'm sorry to hear that. Can you share the transaction id?
+Customer: Yes, it's TX12345. I want a refund or to rebook.
+","The customer is experiencing issues with a failed booking payment, resulting in their card being charged twice. The customer has provided the transaction ID, TX12345, and is seeking a refund or the option to rebook. The agent has begun to assist the customer by requesting the transaction ID.",Negative
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed and my card was charged twice.
+Agent: I'm sorry to hear that. Can you share the transaction id?
+Customer: Yes, it's TX12345. I want a refund or to rebook.
+","The customer is experiencing an issue with a failed payment and a duplicate charge on their card after attempting to book a slot. They have provided the transaction ID, TX12345, and are seeking either a refund or the option to rebook. The customer is looking for a resolution to this payment issue.",Negative
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed and my card was charged twice.
+Agent: I'm sorry to hear that. Can you share the transaction id?
+Customer: Yes, it's TX12345. I want a refund or to rebook.
+","The customer is experiencing issues with a failed booking payment, resulting in their card being charged twice. The customer has provided the transaction ID, TX12345, and is seeking a refund or the option to rebook. The agent has begun to assist the customer by requesting the transaction ID.",Negative
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed and my card was charged twice.
+Agent: I'm sorry to hear that. Can you share the transaction id?
+Customer: Yes, it's TX12345. I want a refund or to rebook.
+hello","The customer is experiencing issues with a payment that was charged twice, and they are seeking a refund or a rebooking. The customer provided the transaction ID, TX12345, to the agent for further investigation. The agent has begun to assist the customer with their concern.",Negative
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed and my card was charged twice.
+Agent: I'm sorry to hear that. Can you share the transaction id?
+Customer: Yes, it's TX12345. I want a refund or to rebook.
+ohk sir","The customer is experiencing issues with a payment that was charged twice, and they are seeking a refund or the option to rebook. The customer provides the transaction ID, TX12345, to aid in resolving the issue. The agent is apologetic and begins to assist the customer.",Negative
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed and my card was charged twice.
+Agent: I'm sorry to hear that. Can you share the transaction id?
+Customer: Yes, it's TX12345. I want a refund or to rebook.
+","The customer is experiencing an issue with a failed payment and a duplicate charge on their card after attempting to book a slot. They have provided the transaction ID, TX12345, and are seeking either a refund or the option to rebook. The customer is looking for a resolution to this payment issue.",Negative
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed and my card was charged twice.
+Agent: I'm sorry to hear that. Can you share the transaction id?
+Customer: Yes, it's TX12345. I want a refund or to rebook.
+","The customer is experiencing issues with a failed booking payment, resulting in their card being charged twice. The customer has provided the transaction ID, TX12345, and is seeking a refund or the option to rebook. The agent has begun to assist the customer by requesting the transaction ID.",Negative
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed and my card was charged twice.
+Agent: I'm sorry to hear that. Can you share the transaction id?
+Customer: Yes, it's TX12345. I want a refund or to rebook.
+","The customer is experiencing an issue with a failed payment and a duplicate charge on their card after attempting to book a slot. They have provided the transaction ID, TX12345, and are seeking either a refund or the option to rebook. The customer is looking for a resolution to this payment issue.",Negative
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed and my card was charged twice.
+Agent: I'm sorry to hear that. Can you share the transaction id?
+Customer: Yes, it's TX12345. I want a refund or to rebook.
+","The customer is experiencing issues with a payment failure and duplicate charge while trying to book a slot, and they are seeking a refund or an opportunity to rebook. The customer provided the transaction id, TX12345, to facilitate the resolution process. The agent has begun to address the customer's concern.",Negative
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed and my card was charged twice.
+Agent: I'm sorry to hear that. Can you share the transaction id?
+Customer: Yes, it's TX12345. I want a refund or to rebook.
+hello","The customer is experiencing issues with a payment that was charged twice, and they are seeking a refund or wanting to rebook their slot. The customer provides the transaction ID, TX12345, to the agent for further assistance. The agent has begun to address the customer's concern.",Negative
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed and my card was charged twice.
+Agent: I'm sorry to hear that. Can you share the transaction id?
+Customer: Yes, it's TX12345. I want a refund or to rebook.
+hello","The customer is experiencing issues with a payment that was charged twice, and they are seeking a refund or wanting to rebook their slot. The customer provides the transaction ID, TX12345, to the agent for further assistance. The agent has begun to address the customer's concern.",Negative
+heelo my name is sannidhi and im pursuing my be of engineering in aiml,"The caller, Sannidhi, introduced herself and shared that she is pursuing a degree in Engineering in AIML. She seems to be initiating a conversation, possibly seeking information or assistance. The context of the call is not yet clear.",Neutral
+"One evening, little Riya found an old, rusty key in her grandmother’s garden. Curious, she ran inside and asked, “Dadi, what does this key open?”
+
+Her grandmother smiled mysteriously. “That’s the key to a treasure only a kind heart can unlock.”
+
+Riya searched the whole house but couldn’t find any locked box or cupboard. The next day, she noticed her neighbor struggling to carry groceries. She helped him, and to her surprise, the rusty key in her pocket started to shine.
+
+Later, she helped a stray puppy find food, and the key glowed even brighter. Finally, when she hugged her grandmother and said, “I love you,” the key turned into a small golden heart and vanished.
+
+The real treasure wasn’t gold or jewels—it was kindness.","A young girl named Riya finds an old key in her grandmother's garden and embarks on a journey to discover what it unlocks, learning that the key responds to her kind actions. As she helps those in need, the key transforms, ultimately revealing that the true treasure is kindness. The story conveys a heartwarming message about the value of compassion and empathy.",Positive
+"One evening, little Riya found an old, rusty key in her grandmother’s garden. Curious, she ran inside and asked, “Dadi, what does this key open?”
+
+Her grandmother smiled mysteriously. “That’s the key to a treasure only a kind heart can unlock.”
+
+Riya searched the whole house but couldn’t find any locked box or cupboard. The next day, she noticed her neighbor struggling to carry groceries. She helped him, and to her surprise, the rusty key in her pocket started to shine.
+
+Later, she helped a stray puppy find food, and the key glowed even brighter. Finally, when she hugged her grandmother and said, “I love you,” the key turned into a small golden heart and vanished.
+
+The real treasure wasn’t gold or jewels—it was kindness.","A young girl named Riya finds an old key in her grandmother's garden and embarks on a journey to discover what it unlocks, learning that the key responds to her kind actions. As she helps those in need, the key transforms, ultimately revealing that the true treasure is kindness. The story conveys a heartwarming message about the value of compassion and empathy.",Positive
+"One evening, little Riya found an old, rusty key in her grandmother’s garden. Curious, she ran inside and asked, “Dadi, what does this key open?”
+
+Her grandmother smiled mysteriously. “That’s the key to a treasure only a kind heart can unlock.”
+
+Riya searched the whole house but couldn’t find any locked box or cupboard. The next day, she noticed her neighbor struggling to carry groceries. She helped him, and to her surprise, the rusty key in her pocket started to shine.
+
+Later, she helped a stray puppy find food, and the key glowed even brighter. Finally, when she hugged her grandmother and said, “I love you,” the key turned into a small golden heart and vanished.
+
+The real treasure wasn’t gold or jewels—it was kindness.","A young girl named Riya finds an old key in her grandmother's garden and embarks on a journey to discover what it unlocks, learning that the key responds to her kind actions. As she helps those in need, the key transforms, ultimately revealing that the true treasure is kindness. The story conveys a heartwarming message about the value of compassion and empathy.",Positive
+"One evening, little Riya found an old, rusty key in her grandmother’s garden. Curious, she ran inside and asked, “Dadi, what does this key open?”
+
+Her grandmother smiled mysteriously. “That’s the key to a treasure only a kind heart can unlock.”
+
+Riya searched the whole house but couldn’t find any locked box or cupboard. The next day, she noticed her neighbor struggling to carry groceries. She helped him, and to her surprise, the rusty key in her pocket started to shine.
+
+Later, she helped a stray puppy find food, and the key glowed even brighter. Finally, when she hugged her grandmother and said, “I love you,” the key turned into a small golden heart and vanished.
+
+The real treasure wasn’t gold or jewels—it was kindness.","A young girl named Riya finds an old key in her grandmother's garden and embarks on a journey to discover what it unlocks, learning that the key responds to her kind actions. As she helps those in need, the key transforms, ultimately revealing that the true treasure is kindness. The story conveys a heartwarming message about the value of compassion and empathy.",Positive
+"One evening, little Riya found an old, rusty key in her grandmother’s garden. Curious, she ran inside and asked, “Dadi, what does this key open?”
+
+Her grandmother smiled mysteriously. “That’s the key to a treasure only a kind heart can unlock.”
+
+Riya searched the whole house but couldn’t find any locked box or cupboard. The next day, she noticed her neighbor struggling to carry groceries. She helped him, and to her surprise, the rusty key in her pocket started to shine.
+
+Later, she helped a stray puppy find food, and the key glowed even brighter. Finally, when she hugged her grandmother and said, “I love you,” the key turned into a small golden heart and vanished.
+
+The real treasure wasn’t gold or jewels—it was kindness.","A young girl named Riya finds an old key in her grandmother's garden and sets out to discover what it unlocks, learning that the true treasure is kindness. Through her good deeds, the key transforms and eventually turns into a golden heart. The story conveys a heartwarming message about the value of kindness and compassion.",Positive
+"One evening, little Riya found an old, rusty key in her grandmother’s garden. Curious, she ran inside and asked, “Dadi, what does this key open?”
+
+Her grandmother smiled mysteriously. “That’s the key to a treasure only a kind heart can unlock.”
+
+Riya searched the whole house but couldn’t find any locked box or cupboard. The next day, she noticed her neighbor struggling to carry groceries. She helped him, and to her surprise, the rusty key in her pocket started to shine.
+
+Later, she helped a stray puppy find food, and the key glowed even brighter. Finally, when she hugged her grandmother and said, “I love you,” the key turned into a small golden heart and vanished.
+
+The real treasure wasn’t gold or jewels—it was kindness.","A young girl named Riya finds an old key in her grandmother's garden and embarks on a journey to discover what it unlocks, learning that the key responds to her kind actions. As she helps those in need, the key transforms, ultimately revealing that the true treasure is kindness. The story conveys a heartwarming message about the value of compassion and empathy.",Positive
+"One evening, little Riya found an old, rusty key in her grandmother’s garden. Curious, she ran inside and asked, “Dadi, what does this key open?”
+
+Her grandmother smiled mysteriously. “That’s the key to a treasure only a kind heart can unlock.”
+
+Riya searched the whole house but couldn’t find any locked box or cupboard. The next day, she noticed her neighbor struggling to carry groceries. She helped him, and to her surprise, the rusty key in her pocket started to shine.
+
+Later, she helped a stray puppy find food, and the key glowed even brighter. Finally, when she hugged her grandmother and said, “I love you,” the key turned into a small golden heart and vanished.
+
+The real treasure wasn’t gold or jewels—it was kindness.","A young girl named Riya finds an old key in her grandmother's garden and sets out to discover what it unlocks, learning that the true treasure is kindness. Through her actions, the key transforms, ultimately turning into a golden heart. The story conveys a heartwarming message about the value of kindness and compassion.",Positive
