@@ -1,6 +1,6 @@
 📞 Mini Tech Challenge — Call Analyzer  
 
-This project is a customer call transcript analyzer** built with Streamlit and the Groq API.  
+This project is a customer call transcript analyzer built with Streamlit and the Groq API.  
 It automatically generates a summary of customer calls, detects overall sentiment (Positive / Neutral / Negative), and saves the results into a CSV file for future reference.  
 
 ---
